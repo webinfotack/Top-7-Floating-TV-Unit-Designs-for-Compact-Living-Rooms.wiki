@@ -1,3 +1,4 @@
+![Tv Units Design](https://miro.medium.com/v2/resize:fit:1100/format:webp/1*dCHrqQ42gPb6MqK8n6uPmg.png)
 In modern houses today, particularly in urban environments such as Bangalore, space is precious. In the case of maximizing a small living room, floating TV unit designs are not only space-efficient but also a fashionable way to go. Not only do these units provide a clean and minimalist look, but they also efficiently organize your entertainment system. With smart tv unit design inspiration, small spaces can be converted into beautiful and highly functional living rooms.
 
 Let us discuss the most popular 7 floating TV unit designs for small living rooms which can beautify your interiors saving space. This blog also guides you in choosing the right design from expert [interior designers in Bangalore](https://www.asenseinterior.com/) and interior designers in Whitefield.

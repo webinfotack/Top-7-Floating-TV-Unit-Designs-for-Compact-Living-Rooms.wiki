@@ -9,7 +9,7 @@ Simplicity is timeless. A minimalist floating TV unit made of natural wood bring
 
 You can complement this setup with soft lighting and open shelves to show small decor pieces. It’s one of the most sought-after tv cabinet designs for living rooms and is greatly recommended by top interior design Bangalore.
 
-
+![Tv Units Design](https://miro.medium.com/v2/resize:fit:1100/format:webp/1*FyMQ6KJoTdZZQiawYAYRtw.jpeg)
 2. Wall-to-Wall Floating TV Unit
 
 A unit spanning across the wall provides a smooth appearance, providing sufficient storage while utilizing your wall space to the fullest. These units usually have closed cabinets and open shelves, providing room for decor, books, and electronics.
@@ -22,7 +22,7 @@ Adding vertical shelves beside your floating TV unit not only adds dimension but
 
 This modern tv unit design blends vertical and horizontal elements, offering a stylish and balanced visual appeal. Many home interior designers in Bangalore use this trick to optimize functionality in smaller homes.
 
-
+![Tv Units Design](https://miro.medium.com/v2/resize:fit:1100/format:webp/1*7DsF7FIzOKq3zqXeMDCI5Q.jpeg)
 4. Glossy White Floating TV Unit
 
 A glossy white finish gives your space a contemporary, polished look. This tv unit design for the living room makes the area look brighter and more spacious. It’s ideal for small apartments, where light reflection can help visually expand the space.
@@ -41,7 +41,7 @@ For a more edgy, urban look, go for an industrial design made from a mix of wood
 
 With the help of an interior designers company in Bangalore, this look can be achieved on a reasonable budget. It’s also a popular choice among young homeowners in interior Bangalore projects.
 
-
+![Tv Units Design](https://miro.medium.com/v2/resize:fit:1100/format:webp/1*DN4mzd0kl_1QrPLCj2N0Bg.jpeg)
 7. Corner Floating TV Unit
 
 In small living rooms, every inch matters. A corner floating TV unit makes use of unused corners and frees up wall space. It’s a clever tv unit design idea for extremely compact setups.
